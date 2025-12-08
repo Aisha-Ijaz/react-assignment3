@@ -6,8 +6,8 @@ function App() {
     <div className='fruits-cont'>
       <h2>Fruits Name</h2>
       <ul>
-        {fruits.map((fruits, index) =>(
-          <li key={index}>{fruits}</li>
+        {fruits.map((fruit, index) =>(
+          <li key={index}>{fruit}</li>
         ))}
       </ul>
     </div>
